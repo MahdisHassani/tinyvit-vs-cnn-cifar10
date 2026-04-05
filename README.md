@@ -110,8 +110,9 @@ Displays incorrectly classified images to better understand model failure cases.
 
 Clone the repository:
 
-```
+```bash
 git clone https://github.com/MahdisHassani/tinyvit-vs-cnn-cifar10.git
+cd tinyvit-vs-cnn-cifar10
 ```
 
 Install dependencies:
